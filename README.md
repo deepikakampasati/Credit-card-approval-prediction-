@@ -68,4 +68,4 @@ http://127.0.0.1:5000
 
 ## Author
 
-APSCHE SmartBridge AI & ML Internship Project
+kampasati Naga Deepika
